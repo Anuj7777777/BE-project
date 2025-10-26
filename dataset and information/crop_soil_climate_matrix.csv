@@ -1,0 +1,32 @@
+Crop,Soil_Type,Climate,Stage,N_need_kg_ha,P_need_kg_ha,K_need_kg_ha,Secondary_Nutrients,Notes
+Bajra,Sandy,Arid,Vegetative,100,50,40,"S,Mo",Thrives in dryland; excess N increases lodging
+Banana,Loamy,Tropical,Fruiting,200,60,200,"Mg,Zn,B","Heavy feeder, needs high K for fruiting"
+Blueberry,Sandy_Loam,Temperate,Fruiting,90,40,90,"S,Fe","Acid-loving, requires low soil pH"
+Coconut,Sandy_Loam,Tropical,Mature,150,60,160,"Mg,B",Responds well to organic manure
+Cotton,Black_Soil,Semi-Arid,Boll Formation,150,60,60,"B,Zn",Sensitive to boron deficiency
+Custard Apple,Loamy,Tropical,Fruiting,120,50,100,"Zn,B",Requires balanced NPK
+Dragon Fruit,Sandy,Arid,Fruiting,100,40,120,"Mg,Zn",Cactus crop; needs K for fruit quality
+French Beans,Sandy_Loam,Sub-Humid,Pod Formation,60,60,60,"Mo,Zn",Moderate feeder; responds to Rhizobium
+Ginger,Loamy,Humid,Rhizome Development,100,50,100,"Mg,Zn",Requires FYM + split N application
+Gram,Loamy,Semi-Arid,Pod Formation,20,60,40,"S,Mo",N fixing legume; low external N needed
+Green Gram,Loamy,Semi-Arid,Pod Formation,20,50,40,"S,Mo",N fixing; responds to P and S
+Groundnut,Sandy,Sub-Humid,Pod Formation,30,60,70,"Ca,B,Mg",Low N due to fixation; gypsum at pegging improves yield
+Guava,Loamy,Tropical,Fruiting,120,60,120,"Zn,B",Responds well to FYM + micronutrients
+Jowar,Sandy,Arid,Vegetative,100,50,40,"S,Mo",Similar to Bajra in requirements
+Linseed,Loamy,Temperate,Vegetative,60,40,40,"S,Zn",Oilseed; requires S for oil quality
+Mango,Loamy,Tropical,Fruiting,200,60,200,"Zn,B",Requires balanced NPK for fruit yield
+Matki,Loamy,Semi-Arid,Pod Formation,20,50,40,"S,Mo","Pulses, fixes N, low external N need"
+Onion,Sandy_Loam,Sub-Tropical,Bulb Formation,120,60,100,"S,Zn",High S requirement for bulb pungency
+Pomegranate,Loamy,Tropical,Fruiting,150,60,120,"Zn,B",Balanced NPK essential for fruit set
+Potatoes,Sandy_Loam,Temperate,Tuber Formation,200,90,150,"Mg,S",High feeder; needs high K for tuber quality
+Rice,Clay,Monsoon,Tillering,150,60,60,"Zn,Fe",Needs puddled soil; Zn deficiency common
+Safflower,Sandy,Semi-Arid,Vegetative,60,40,40,"S,Zn",Oilseed crop; moderate feeder
+Sesamum,Sandy,Semi-Arid,Vegetative,40,30,30,"S,Mo",Requires S for oil content
+Sorghum,Sandy,Semi-Arid,Vegetative,120,60,40,"S,Mo",Similar to Jowar in needs
+Soybean,Loamy,Sub-Humid,Pod Filling,20,60,40,"Ca,S","N fixing legume, reduces N fertilizer"
+Strawberry,Sandy_Loam,Temperate,Fruiting,120,60,120,"B,Zn",Needs high K for fruit quality
+Sugarcane,Clay_Loam,Tropical,Grand Growth,250,115,115,"Fe,Mg",High N demand; trash mulching improves yield
+Tomato,Sandy_Loam,Sub-Humid,Fruiting,180,90,120,"Ca,B,Mg",Needs high K for fruit quality
+Turmeric,Loamy,Humid,Rhizome Development,150,60,150,"Mg,Zn",High organic matter requirement
+Udid,Loamy,Semi-Arid,Pod Formation,20,50,40,"S,Mo",Pulses; low N demand due to fixation
+Wheat,Loamy,Sub-Humid,Vegetative,120,60,40,Zn,Sensitive to Zn deficiency; responds well to FYM

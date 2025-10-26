@@ -1,0 +1,14 @@
+{
+  "dataset": "c:\\Users\\Sanved\\OneDrive\\Desktop\\grape smart agritech\\scripts\\../dataset and information/crop_data_realworld_v3.csv",
+  "rows": 15500,
+  "unique_crops": 31,
+  "cv_mean_accuracy": 0.122,
+  "cv_scores": [
+    0.11645161290322581,
+    0.11870967741935484,
+    0.11967741935483871,
+    0.13096774193548388,
+    0.12419354838709677
+  ],
+  "test_accuracy": 0.1432258064516129
+}
